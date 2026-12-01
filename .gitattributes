@@ -1,0 +1,4 @@
+# LF everywhere; data and solutions byte for byte, so the SHA-256 values hold on any checkout
+* text=auto eol=lf
+data/** -text
+solutions/** -text
