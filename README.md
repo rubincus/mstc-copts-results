@@ -10,9 +10,9 @@ The values come from the final campaign (10 runs of 60 s per instance) of the fi
 ## Results
 
 A value is a new best-known value when it is below every value published for the instance; a first feasible
-solution is one for an instance with no published feasible solution. The 48 RTS instances reappear in the ERS set
-under the same file names (the ERS files list each conflicting pair in a different way); each instance is listed
-once, under RTS, and the manifest gives the SHA-256 of the RTS file.
+solution is one for an instance with no published feasible solution. 47 of the 48 RTS instances reappear in the ERS
+set under the same file names (the RTS files list every conflicting pair in both orders, the ERS files once); each instance is
+listed once, under RTS, and the manifest gives the SHA-256 of the RTS file.
 
 | Family | New best-known values | First feasible solutions | of which the planted tree |
 |---|---:|---:|---:|
