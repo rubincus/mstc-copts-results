@@ -4,7 +4,7 @@ rts,40_546_14879_0.txt,new_bks,1388,IOA2026 supplement,1382,0.432,10/10,False,ER
 rts,40_546_44636_0.txt,first_feasible,,,3900,,10/10,True,,final
 rts,50_490_11981_0.txt,first_feasible,,,2481,,10/10,False,ERS,final
 rts,50_613_18758_0.txt,first_feasible,,,2178,,10/10,False,ERS,final
-rts,50_858_36765_0.txt,new_bks,2016,IOA2026 supplement,1783,11.558,9/10,False,ERS,final
+rts,50_858_36765_0.txt,new_bks,2016,IOA2026 supplement,1779,11.756,3/3,False,ERS,GPU
 ccpr,CMST_100_1485_44075_931.cms,new_bks,1374,KS2025 table A1; MS2025 table 2,1243,9.534,8/10,False,,final
 ccpr,CMST_100_1485_44075_937.cms,new_bks,1291,KS2025 table A1; MS2025 table 2,1243,3.718,9/10,False,,final
 ccpr,CMST_100_1485_44075_943.cms,new_bks,1344,KS2025 table A1; MS2025 table 2,1242,7.589,3/10,False,,final
@@ -16,6 +16,7 @@ ccpr,CMST_100_1485_77131_973.cms,first_feasible,,,1926,,6/10,False,,final
 ccpr,CMST_100_1485_77131_979.cms,first_feasible,,,2065,,1/10,False,,original
 ccpr,CMST_100_1485_77131_985.cms,first_feasible,,,1944,,2/10,False,,final
 ccpr,CMST_100_1980_137145_1069.cms,first_feasible,,,1956,,1/10,False,,final
+ccpr,CMST_100_1980_137145_1075.cms,first_feasible,,,1893,,1/3,False,,GPU
 ccpr,CMST_100_1980_78369_1021.cms,new_bks,1234,KS2025 table A1; MS2025 table 2,1165,5.592,9/10,False,,final
 ccpr,CMST_100_1980_78369_1027.cms,new_bks,1187,KS2025 table A1; MS2025 table 2,1139,4.044,2/10,False,,final
 ccpr,CMST_100_1980_78369_1033.cms,new_bks,1213,KS2025 table A1; MS2025 table 2,1170,3.545,1/10,False,,original
@@ -62,7 +63,7 @@ ccpr,CMST_75_832_13828_673.cms,new_bks,892,KS2025 table A1; MS2025 table 2,889,0
 ccpr,CMST_75_832_13828_679.cms,new_bks,915,KS2025 table A1; MS2025 table 2,905,1.093,10/10,False,,final
 ccpr,CMST_75_832_24199_691.cms,first_feasible,,,1228,,3/10,False,,final
 ccpr,CMST_75_832_24199_697.cms,first_feasible,,,1145,,6/10,False,,final
-ccpr,CMST_75_832_24199_703.cms,first_feasible,,,1206,,2/10,False,,final
+ccpr,CMST_75_832_24199_703.cms,first_feasible,,,1189,,1/3,False,,GPU
 ccpr,CMST_75_832_24199_709.cms,first_feasible,,,1202,,10/10,False,,final
 ccpr,CMST_75_832_24199_715.cms,first_feasible,,,1223,,3/10,False,,final
 ers,100_1485_110187_0.txt,first_feasible,,,9900,,8/10,True,,final
@@ -99,9 +100,10 @@ ers,75_1388_192516_0.txt,first_feasible,,,7400,,10/10,True,,final
 ers,75_1388_288773_0.txt,first_feasible,,,7400,,10/10,True,,final
 ers,75_1665_277056_0.txt,first_feasible,,,7400,,10/10,True,,final
 ers,75_1665_415584_0.txt,first_feasible,,,7400,,10/10,True,,final
+ers,75_1943_188665_0.txt,first_feasible,,,4599,,1/3,False,,GPU
 ers,75_1943_377331_0.txt,first_feasible,,,7400,,10/10,True,,final
 ers,75_1943_565996_0.txt,first_feasible,,,7400,,10/10,True,,final
-ers,75_2220_246309_0.txt,first_feasible,,,4424,,1/10,False,,final
+ers,75_2220_246309_0.txt,first_feasible,,,3638,,1/3,False,,GPU
 ers,75_2220_492618_0.txt,first_feasible,,,7400,,10/10,True,,final
 ers,75_2220_738927_0.txt,first_feasible,,,7400,,10/10,True,,final
 ers,75_2220_985236_0.txt,first_feasible,,,7400,,10/10,True,,final

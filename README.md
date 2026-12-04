@@ -5,7 +5,7 @@ search on the benchmark instances of the minimum spanning tree problem with conf
 with a script that verifies each of them against the original instance files. The script uses only the Python
 standard library.
 
-The values come from the final campaign (10 runs of 60 s per instance) of the final configuration of the method, except 4 that only the original configuration found in the same experimental setting: CMST_100_1485_77131_967.cms (1934), CMST_100_1485_77131_979.cms (2065), CMST_100_1980_78369_1033.cms (1170), z200-600-1797.gcc (13811). The final configuration alone gives 42 new best-known values and 66 first feasible solutions. The column `configuration` of `data/new_best_known.csv` says which configuration found each value.
+The values come from the final campaign (10 runs of 60 s per instance) of the final configuration of the method, except 4 from the original configuration (same setting), which found a lower value than the final configuration or the only feasible tree: CMST_100_1485_77131_967.cms (1934), CMST_100_1485_77131_979.cms (2065), CMST_100_1980_78369_1033.cms (1170), z200-600-1797.gcc (13811); and 5 from the GPU configuration (GPU version, three runs of 60 s on the 164 instances of the discriminating set D), which found a lower value than the final configuration or the only feasible tree: 50_858_36765_0.txt (1779), CMST_100_1980_137145_1075.cms (1893), CMST_75_832_24199_703.cms (1189), 75_1943_188665_0.txt (4599), 75_2220_246309_0.txt (3638). The final configuration alone gives 42 new best-known values and 66 first feasible solutions. The column `configuration` of `data/new_best_known.csv` says which configuration found each value.
 
 ## Results
 
@@ -18,10 +18,10 @@ listed once, under RTS, and the manifest gives the SHA-256 of the RTS file.
 |---|---:|---:|---:|
 | ZKP type 1 | 1 | 0 | 0 |
 | ZKP type 2 | 0 | 0 | 0 |
-| CCPR | 36 | 24 | 0 |
+| CCPR | 36 | 25 | 0 |
 | RTS | 3 | 3 | 1 |
-| ERS | 2 | 41 | 36 |
-| **Total** | **42** | **68** | **37** |
+| ERS | 2 | 42 | 36 |
+| **Total** | **42** | **70** | **37** |
 
 On the ERS and RTS instances the generator of Izer, Oncan and Altinel (2026) plants a feasible tree whose edges all
 weigh 100, while every other edge weighs between 20 and 90; a feasible tree of weight 100(n-1) can therefore be
@@ -36,7 +36,7 @@ New best-known values:
 | 50_735_26975_0.txt | ERS | 2880 | 1873 | 34.97% |
 | 50_980_47971_0.txt | ERS | 2056 | 1666 | 18.97% |
 | CMST_100_990_19583_841.cms | CCPR | 1570 | 1367 | 12.93% |
-| 50_858_36765_0.txt | RTS | 2016 | 1783 | 11.56% |
+| 50_858_36765_0.txt | RTS | 2016 | 1779 | 11.76% |
 | CMST_100_1485_44075_955.cms | CCPR | 1370 | 1228 | 10.37% |
 | CMST_100_1485_44075_931.cms | CCPR | 1374 | 1243 | 9.53% |
 | CMST_75_1110_43085_793.cms | CCPR | 1194 | 1083 | 9.30% |
